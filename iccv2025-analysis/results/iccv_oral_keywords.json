@@ -1,0 +1,1138 @@
+[
+  {
+    "keyword": "diffusion models",
+    "count": 4
+  },
+  {
+    "keyword": "robotics",
+    "count": 3
+  },
+  {
+    "keyword": "self-supervised learning",
+    "count": 3
+  },
+  {
+    "keyword": "3d gaussian splatting",
+    "count": 2
+  },
+  {
+    "keyword": "3d point tracking",
+    "count": 2
+  },
+  {
+    "keyword": "3d reconstruction",
+    "count": 2
+  },
+  {
+    "keyword": "computational efficiency",
+    "count": 2
+  },
+  {
+    "keyword": "differentiable rendering",
+    "count": 2
+  },
+  {
+    "keyword": "explainable ai (xai)",
+    "count": 2
+  },
+  {
+    "keyword": "image generation",
+    "count": 2
+  },
+  {
+    "keyword": "image retrieval",
+    "count": 2
+  },
+  {
+    "keyword": "monocular depth estimation",
+    "count": 2
+  },
+  {
+    "keyword": "novel view synthesis",
+    "count": 2
+  },
+  {
+    "keyword": "foundation models",
+    "count": 2
+  },
+  {
+    "keyword": "whole slide image classification",
+    "count": 2
+  },
+  {
+    "keyword": "semantic segmentation",
+    "count": 2
+  },
+  {
+    "keyword": "robot learning",
+    "count": 2
+  },
+  {
+    "keyword": "generative pre-training",
+    "count": 2
+  },
+  {
+    "keyword": "generalization",
+    "count": 2
+  },
+  {
+    "keyword": "transformer-based decoder",
+    "count": 2
+  },
+  {
+    "keyword": "3d interactive segmentation",
+    "count": 2
+  },
+  {
+    "keyword": "gaussian splatting",
+    "count": 2
+  },
+  {
+    "keyword": "3d awareness",
+    "count": 1
+  },
+  {
+    "keyword": "4d content generation",
+    "count": 1
+  },
+  {
+    "keyword": "causal inference",
+    "count": 1
+  },
+  {
+    "keyword": "camera motion estimation",
+    "count": 1
+  },
+  {
+    "keyword": "camera trajectory redirection",
+    "count": 1
+  },
+  {
+    "keyword": "cost volumes",
+    "count": 1
+  },
+  {
+    "keyword": "dynamic scenes",
+    "count": 1
+  },
+  {
+    "keyword": "early-fusion architectures",
+    "count": 1
+  },
+  {
+    "keyword": "finetuning",
+    "count": 1
+  },
+  {
+    "keyword": "geo-localization",
+    "count": 1
+  },
+  {
+    "keyword": "image compression",
+    "count": 1
+  },
+  {
+    "keyword": "identity leakage",
+    "count": 1
+  },
+  {
+    "keyword": "joint embedding space",
+    "count": 1
+  },
+  {
+    "keyword": "k-nearest neighbors (knn)",
+    "count": 1
+  },
+  {
+    "keyword": "knowledge distillation",
+    "count": 1
+  },
+  {
+    "keyword": "late-fusion architectures",
+    "count": 1
+  },
+  {
+    "keyword": "memory footprint",
+    "count": 1
+  },
+  {
+    "keyword": "metric learning",
+    "count": 1
+  },
+  {
+    "keyword": "mixture of experts (moes)",
+    "count": 1
+  },
+  {
+    "keyword": "model compression",
+    "count": 1
+  },
+  {
+    "keyword": "monocular videos",
+    "count": 1
+  },
+  {
+    "keyword": "motion blur",
+    "count": 1
+  },
+  {
+    "keyword": "motion flow estimation",
+    "count": 1
+  },
+  {
+    "keyword": "multimodal large language models (mllms)",
+    "count": 1
+  },
+  {
+    "keyword": "multimodal models",
+    "count": 1
+  },
+  {
+    "keyword": "multi-view 3d vision",
+    "count": 1
+  },
+  {
+    "keyword": "multi-view image generation",
+    "count": 1
+  },
+  {
+    "keyword": "network pruning",
+    "count": 1
+  },
+  {
+    "keyword": "object localization",
+    "count": 1
+  },
+  {
+    "keyword": "online tracking",
+    "count": 1
+  },
+  {
+    "keyword": "optical flow estimation",
+    "count": 1
+  },
+  {
+    "keyword": "physics-based modeling",
+    "count": 1
+  },
+  {
+    "keyword": "point cloud processing",
+    "count": 1
+  },
+  {
+    "keyword": "pose estimation",
+    "count": 1
+  },
+  {
+    "keyword": "radiance fields",
+    "count": 1
+  },
+  {
+    "keyword": "random fourier features",
+    "count": 1
+  },
+  {
+    "keyword": "rate-distortion (rd) performance",
+    "count": 1
+  },
+  {
+    "keyword": "raytracing",
+    "count": 1
+  },
+  {
+    "keyword": "rendering artifacts",
+    "count": 1
+  },
+  {
+    "keyword": "resource-constrained hardware",
+    "count": 1
+  },
+  {
+    "keyword": "retrieval-based methods",
+    "count": 1
+  },
+  {
+    "keyword": "room acoustic rendering",
+    "count": 1
+  },
+  {
+    "keyword": "scaling laws",
+    "count": 1
+  },
+  {
+    "keyword": "scene representation",
+    "count": 1
+  },
+  {
+    "keyword": "self-calibration",
+    "count": 1
+  },
+  {
+    "keyword": "spatial audio",
+    "count": 1
+  },
+  {
+    "keyword": "structure from motion (sfm)",
+    "count": 1
+  },
+  {
+    "keyword": "talking head generation",
+    "count": 1
+  },
+  {
+    "keyword": "timestamp prediction",
+    "count": 1
+  },
+  {
+    "keyword": "token activation map (tam)",
+    "count": 1
+  },
+  {
+    "keyword": "token merging",
+    "count": 1
+  },
+  {
+    "keyword": "transformer models",
+    "count": 1
+  },
+  {
+    "keyword": "uncalibrated reconstruction",
+    "count": 1
+  },
+  {
+    "keyword": "video generation",
+    "count": 1
+  },
+  {
+    "keyword": "vision transformers",
+    "count": 1
+  },
+  {
+    "keyword": "volumetric rendering",
+    "count": 1
+  },
+  {
+    "keyword": "vr/ar",
+    "count": 1
+  },
+  {
+    "keyword": "self-ensembling",
+    "count": 1
+  },
+  {
+    "keyword": "few-shot learning",
+    "count": 1
+  },
+  {
+    "keyword": "bundle adjustment",
+    "count": 1
+  },
+  {
+    "keyword": "dynamic scene reconstruction",
+    "count": 1
+  },
+  {
+    "keyword": "camera pose estimation",
+    "count": 1
+  },
+  {
+    "keyword": "model distillation",
+    "count": 1
+  },
+  {
+    "keyword": "3d lidar scene completion",
+    "count": 1
+  },
+  {
+    "keyword": "structural loss",
+    "count": 1
+  },
+  {
+    "keyword": "3d scene understanding",
+    "count": 1
+  },
+  {
+    "keyword": "vision-language pretraining",
+    "count": 1
+  },
+  {
+    "keyword": "dataset distillation",
+    "count": 1
+  },
+  {
+    "keyword": "label space lightening",
+    "count": 1
+  },
+  {
+    "keyword": "remote sensing",
+    "count": 1
+  },
+  {
+    "keyword": "heat conduction operator",
+    "count": 1
+  },
+  {
+    "keyword": "proactive perturbations",
+    "count": 1
+  },
+  {
+    "keyword": "deepfake defense",
+    "count": 1
+  },
+  {
+    "keyword": "face swapping",
+    "count": 1
+  },
+  {
+    "keyword": "identity cloaking",
+    "count": 1
+  },
+  {
+    "keyword": "earth observation",
+    "count": 1
+  },
+  {
+    "keyword": "multimodal ai",
+    "count": 1
+  },
+  {
+    "keyword": "motion synthesis",
+    "count": 1
+  },
+  {
+    "keyword": "spatio-temporal control",
+    "count": 1
+  },
+  {
+    "keyword": "masked motion modeling",
+    "count": 1
+  },
+  {
+    "keyword": "3d gaussian avatars",
+    "count": 1
+  },
+  {
+    "keyword": "hair compositionality",
+    "count": 1
+  },
+  {
+    "keyword": "streaming video representation",
+    "count": 1
+  },
+  {
+    "keyword": "multitask learning",
+    "count": 1
+  },
+  {
+    "keyword": "causal temporal attention",
+    "count": 1
+  },
+  {
+    "keyword": "online action detection",
+    "count": 1
+  },
+  {
+    "keyword": "video instance segmentation",
+    "count": 1
+  },
+  {
+    "keyword": "video question answering",
+    "count": 1
+  },
+  {
+    "keyword": "co-speech gesture understanding",
+    "count": 1
+  },
+  {
+    "keyword": "tri-modal representation",
+    "count": 1
+  },
+  {
+    "keyword": "feature upsampling",
+    "count": 1
+  },
+  {
+    "keyword": "vision foundation models",
+    "count": 1
+  },
+  {
+    "keyword": "hyperbolic space",
+    "count": 1
+  },
+  {
+    "keyword": "visual hierarchies",
+    "count": 1
+  },
+  {
+    "keyword": "3d human pose prior",
+    "count": 1
+  },
+  {
+    "keyword": "selective state space models (mamba)",
+    "count": 1
+  },
+  {
+    "keyword": "group masking mamba",
+    "count": 1
+  },
+  {
+    "keyword": "multi-instance learning (mil)",
+    "count": 1
+  },
+  {
+    "keyword": "real-time applications",
+    "count": 1
+  },
+  {
+    "keyword": "autonomous driving",
+    "count": 1
+  },
+  {
+    "keyword": "slam systems",
+    "count": 1
+  },
+  {
+    "keyword": "disentangled latent spaces",
+    "count": 1
+  },
+  {
+    "keyword": "pixel-level understanding",
+    "count": 1
+  },
+  {
+    "keyword": "inverse problems",
+    "count": 1
+  },
+  {
+    "keyword": "overfitting mitigation",
+    "count": 1
+  },
+  {
+    "keyword": "sparse view training",
+    "count": 1
+  },
+  {
+    "keyword": "mamba",
+    "count": 1
+  },
+  {
+    "keyword": "multi-instance learning",
+    "count": 1
+  },
+  {
+    "keyword": "facial performance capture",
+    "count": 1
+  },
+  {
+    "keyword": "analysis-by-synthesis",
+    "count": 1
+  },
+  {
+    "keyword": "signed distance functions (sdf)",
+    "count": 1
+  },
+  {
+    "keyword": "so(3) extrapolation",
+    "count": 1
+  },
+  {
+    "keyword": "dynamical systems",
+    "count": 1
+  },
+  {
+    "keyword": "neural controlled differential equations",
+    "count": 1
+  },
+  {
+    "keyword": "object pose estimation",
+    "count": 1
+  },
+  {
+    "keyword": "pose confidence estimation",
+    "count": 1
+  },
+  {
+    "keyword": "text animation",
+    "count": 1
+  },
+  {
+    "keyword": "text-to-3d generation",
+    "count": 1
+  },
+  {
+    "keyword": "large language model (llm)",
+    "count": 1
+  },
+  {
+    "keyword": "autoregressive models",
+    "count": 1
+  },
+  {
+    "keyword": "physics-aware modeling",
+    "count": 1
+  },
+  {
+    "keyword": "rotation averaging",
+    "count": 1
+  },
+  {
+    "keyword": "anisotropic optimization",
+    "count": 1
+  },
+  {
+    "keyword": "global optimization",
+    "count": 1
+  },
+  {
+    "keyword": "conformal prediction",
+    "count": 1
+  },
+  {
+    "keyword": "3d shape abstraction",
+    "count": 1
+  },
+  {
+    "keyword": "bezier curves",
+    "count": 1
+  },
+  {
+    "keyword": "shape deformation",
+    "count": 1
+  },
+  {
+    "keyword": "3d mesh reconstruction",
+    "count": 1
+  },
+  {
+    "keyword": "3d shape generation",
+    "count": 1
+  },
+  {
+    "keyword": "arbitrary topology modeling",
+    "count": 1
+  },
+  {
+    "keyword": "implicit field methods",
+    "count": 1
+  },
+  {
+    "keyword": "sparse voxel representations",
+    "count": 1
+  },
+  {
+    "keyword": "variational autoencoder (vae)",
+    "count": 1
+  },
+  {
+    "keyword": "rectified flow transformer",
+    "count": 1
+  },
+  {
+    "keyword": "camera control",
+    "count": 1
+  },
+  {
+    "keyword": "generative models",
+    "count": 1
+  },
+  {
+    "keyword": "video re-rendering",
+    "count": 1
+  },
+  {
+    "keyword": "stereo matching",
+    "count": 1
+  },
+  {
+    "keyword": "generative image watermarking",
+    "count": 1
+  },
+  {
+    "keyword": "inversion-based watermarking",
+    "count": 1
+  },
+  {
+    "keyword": "mixture of experts (moe)",
+    "count": 1
+  },
+  {
+    "keyword": "occlusion control",
+    "count": 1
+  },
+  {
+    "keyword": "latent rendering",
+    "count": 1
+  },
+  {
+    "keyword": "volume rendering",
+    "count": 1
+  },
+  {
+    "keyword": "training-free image generation",
+    "count": 1
+  },
+  {
+    "keyword": "character animation",
+    "count": 1
+  },
+  {
+    "keyword": "latent motion tokens",
+    "count": 1
+  },
+  {
+    "keyword": "computer vision",
+    "count": 1
+  },
+  {
+    "keyword": "uncertainty quantification",
+    "count": 1
+  },
+  {
+    "keyword": "high-resolution modeling",
+    "count": 1
+  },
+  {
+    "keyword": "latent space",
+    "count": 1
+  },
+  {
+    "keyword": "large language models (llms)",
+    "count": 1
+  },
+  {
+    "keyword": "latent motion tokenizer",
+    "count": 1
+  },
+  {
+    "keyword": "diffusion transformer",
+    "count": 1
+  },
+  {
+    "keyword": "discrete wavelet transform (dwt)",
+    "count": 1
+  },
+  {
+    "keyword": "automated model evaluation",
+    "count": 1
+  },
+  {
+    "keyword": "prediction consistency and reliability (pcr)",
+    "count": 1
+  },
+  {
+    "keyword": "non-maximum suppression (nms)",
+    "count": 1
+  },
+  {
+    "keyword": "diffusion adaptation",
+    "count": 1
+  },
+  {
+    "keyword": "geometric reconstruction",
+    "count": 1
+  },
+  {
+    "keyword": "deep learning-based depth analysis",
+    "count": 1
+  },
+  {
+    "keyword": "flow models",
+    "count": 1
+  },
+  {
+    "keyword": "ordinary differential equation (ode)",
+    "count": 1
+  },
+  {
+    "keyword": "optical flow",
+    "count": 1
+  },
+  {
+    "keyword": "conditional diffusion",
+    "count": 1
+  },
+  {
+    "keyword": "superquadrics",
+    "count": 1
+  },
+  {
+    "keyword": "instance segmentation",
+    "count": 1
+  },
+  {
+    "keyword": "contrastive language-image pre-training (clip)",
+    "count": 1
+  },
+  {
+    "keyword": "segment anything model (sam)",
+    "count": 1
+  },
+  {
+    "keyword": "deep image prior (dip)",
+    "count": 1
+  },
+  {
+    "keyword": "diffusion image prior (diip)",
+    "count": 1
+  },
+  {
+    "keyword": "early stopping",
+    "count": 1
+  },
+  {
+    "keyword": "multi-level mask generation",
+    "count": 1
+  },
+  {
+    "keyword": "entity-level mask refinement",
+    "count": 1
+  },
+  {
+    "keyword": "computational lens",
+    "count": 1
+  },
+  {
+    "keyword": "digital twin",
+    "count": 1
+  },
+  {
+    "keyword": "agent framework",
+    "count": 1
+  },
+  {
+    "keyword": "voxel-based encoder",
+    "count": 1
+  },
+  {
+    "keyword": "robot manipulation",
+    "count": 1
+  },
+  {
+    "keyword": "single image super-resolution (sr)",
+    "count": 1
+  },
+  {
+    "keyword": "object detection",
+    "count": 1
+  },
+  {
+    "keyword": "model evaluation",
+    "count": 1
+  },
+  {
+    "keyword": "fashion image generation",
+    "count": 1
+  },
+  {
+    "keyword": "object counting",
+    "count": 1
+  },
+  {
+    "keyword": "image editing",
+    "count": 1
+  },
+  {
+    "keyword": "motion restoration",
+    "count": 1
+  },
+  {
+    "keyword": "video frame interpolation",
+    "count": 1
+  },
+  {
+    "keyword": "svg synthesis",
+    "count": 1
+  },
+  {
+    "keyword": "image vectorization",
+    "count": 1
+  },
+  {
+    "keyword": "3d scene decomposition",
+    "count": 1
+  },
+  {
+    "keyword": "controllable visual content generation",
+    "count": 1
+  },
+  {
+    "keyword": "controllable visual content editing",
+    "count": 1
+  },
+  {
+    "keyword": "open-vocabulary semantic segmentation",
+    "count": 1
+  },
+  {
+    "keyword": "image restoration (ir)",
+    "count": 1
+  },
+  {
+    "keyword": "deblurring",
+    "count": 1
+  },
+  {
+    "keyword": "denoising",
+    "count": 1
+  },
+  {
+    "keyword": "entity segmentation (es)",
+    "count": 1
+  },
+  {
+    "keyword": "spatially-selective focusing",
+    "count": 1
+  },
+  {
+    "keyword": "depth map estimation",
+    "count": 1
+  },
+  {
+    "keyword": "online reasoning video segmentation",
+    "count": 1
+  },
+  {
+    "keyword": "video data",
+    "count": 1
+  },
+  {
+    "keyword": "multimodal",
+    "count": 1
+  },
+  {
+    "keyword": "text-to-image (t2i)",
+    "count": 1
+  },
+  {
+    "keyword": "3d objects",
+    "count": 1
+  },
+  {
+    "keyword": "point clouds",
+    "count": 1
+  },
+  {
+    "keyword": "datasets",
+    "count": 1
+  },
+  {
+    "keyword": "corruptions",
+    "count": 1
+  },
+  {
+    "keyword": "completeness (xai property)",
+    "count": 1
+  },
+  {
+    "keyword": "embodied ai",
+    "count": 1
+  },
+  {
+    "keyword": "zero-shot",
+    "count": 1
+  },
+  {
+    "keyword": "training-free",
+    "count": 1
+  },
+  {
+    "keyword": "open-world",
+    "count": 1
+  },
+  {
+    "keyword": "hardware-agnostic",
+    "count": 1
+  },
+  {
+    "keyword": "voxel-based sparse encoder",
+    "count": 1
+  },
+  {
+    "keyword": "implicit click fusion",
+    "count": 1
+  },
+  {
+    "keyword": "3d environments",
+    "count": 1
+  },
+  {
+    "keyword": "object selection",
+    "count": 1
+  },
+  {
+    "keyword": "object manipulation",
+    "count": 1
+  },
+  {
+    "keyword": "foundational models",
+    "count": 1
+  },
+  {
+    "keyword": "mmwave radars",
+    "count": 1
+  },
+  {
+    "keyword": "single-chip radars",
+    "count": 1
+  },
+  {
+    "keyword": "4d single-chip radar",
+    "count": 1
+  },
+  {
+    "keyword": "3d occupancy",
+    "count": 1
+  },
+  {
+    "keyword": "generalizable radar transformer (grt)",
+    "count": 1
+  },
+  {
+    "keyword": "raw radar data",
+    "count": 1
+  },
+  {
+    "keyword": "large datasets",
+    "count": 1
+  },
+  {
+    "keyword": "event-based visual vibrometry",
+    "count": 1
+  },
+  {
+    "keyword": "event camera",
+    "count": 1
+  },
+  {
+    "keyword": "visual vibrometry",
+    "count": 1
+  },
+  {
+    "keyword": "high-speed visual vibration sensing",
+    "count": 1
+  },
+  {
+    "keyword": "subtle motion estimation",
+    "count": 1
+  },
+  {
+    "keyword": "hybrid camera system",
+    "count": 1
+  },
+  {
+    "keyword": "optimization-based approach",
+    "count": 1
+  },
+  {
+    "keyword": "neural network",
+    "count": 1
+  },
+  {
+    "keyword": "remote acquisition of audio signals",
+    "count": 1
+  },
+  {
+    "keyword": "material property estimation",
+    "count": 1
+  },
+  {
+    "keyword": "high temporal resolution",
+    "count": 1
+  },
+  {
+    "keyword": "dynamic range",
+    "count": 1
+  },
+  {
+    "keyword": "low bandwidth",
+    "count": 1
+  },
+  {
+    "keyword": "data efficiency",
+    "count": 1
+  },
+  {
+    "keyword": "forestformer3d",
+    "count": 1
+  },
+  {
+    "keyword": "end-to-end segmentation",
+    "count": 1
+  },
+  {
+    "keyword": "forest lidar 3d point clouds",
+    "count": 1
+  },
+  {
+    "keyword": "individual tree segmentation",
+    "count": 1
+  },
+  {
+    "keyword": "lidar",
+    "count": 1
+  },
+  {
+    "keyword": "3d point clouds",
+    "count": 1
+  },
+  {
+    "keyword": "isa-guided query point selection",
+    "count": 1
+  },
+  {
+    "keyword": "score-based block merging strategy",
+    "count": 1
+  },
+  {
+    "keyword": "one-to-many association mechanism",
+    "count": 1
+  },
+  {
+    "keyword": "robustness",
+    "count": 1
+  },
+  {
+    "keyword": "unseen environments",
+    "count": 1
+  },
+  {
+    "keyword": "in-domain datasets",
+    "count": 1
+  },
+  {
+    "keyword": "out-of-domain datasets",
+    "count": 1
+  },
+  {
+    "keyword": "image reconstruction",
+    "count": 1
+  },
+  {
+    "keyword": "3d generation",
+    "count": 1
+  },
+  {
+    "keyword": "laser scans",
+    "count": 1
+  },
+  {
+    "keyword": "robot scans",
+    "count": 1
+  },
+  {
+    "keyword": "automotive sensing",
+    "count": 1
+  },
+  {
+    "keyword": "indoor sensing",
+    "count": 1
+  },
+  {
+    "keyword": "forest management",
+    "count": 1
+  },
+  {
+    "keyword": "ecological research",
+    "count": 1
+  }
+]

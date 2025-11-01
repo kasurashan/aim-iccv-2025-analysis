@@ -1,0 +1,44 @@
+{
+  "Multimodal_Learning": [
+    "Vision-Language Model",
+    "Audio-Vision-Language",
+    "Tactile Perception",
+    "Sensor Fusion",
+    "RGB-D",
+    "Retrieval-Augmented Methods",
+    "Omnimodal Learning",
+    "Vision-Language-Action"
+  ],
+  "Efficient_Model_Learning": [
+    "Model Merging",
+    "Token Pruning",
+    "Token Compression",
+    "Quantization",
+    "Prompt Tuning",
+    "Training-Free",
+    "Backpropagation-Free",
+    "Memory-Efficient Attention"
+  ],
+  "Domain_Adaptation": [
+    "Test-Time Adaptation",
+    "Domain Shift",
+    "Prompt Tuning",
+    "Backpropagation-Free"
+  ],
+  "Video_Understanding": [
+    "Video Captioning"
+  ],
+  "Robotics_AI": [
+    "Robot Manipulation",
+    "Preference-based Reinforcement Learning",
+    "Tactile Perception",
+    "Sensor Fusion",
+    "Vision-Language-Action"
+  ],
+  "3D_Vision": [
+    "RGB-D",
+    "Instance Segmentation",
+    "Amodal Segmentation",
+    "Occlusion Reasoning"
+  ]
+}
